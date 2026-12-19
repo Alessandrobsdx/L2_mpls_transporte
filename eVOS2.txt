@@ -1,0 +1,65 @@
+et version 24.4R1.8-EVO
+set system host-name vEVO2
+set system root-authentication encrypted-password "$1$uIGxnJri$qc7BFAITug8tIF899hX6v0"
+set chassis aggregated-devices ethernet device-count 10
+set chassis pseudowire-service device-count 2048
+set chassis fpc 0 pic 0 tunnel-services
+set chassis network-services enhanced-ip
+set interfaces et-0/0/0 unit 0 family inet address 10.252.66.2/30
+set interfaces et-0/0/0 unit 0 family mpls
+set interfaces et-0/0/5 flexible-vlan-tagging
+set interfaces et-0/0/10 flexible-vlan-tagging
+set interfaces et-0/0/10 encapsulation flexible-ethernet-services
+set interfaces et-0/0/10 unit 100 encapsulation vlan-ccc
+set interfaces et-0/0/10 unit 100 vlan-id 100
+set interfaces et-0/0/10 unit 600 encapsulation vlan-bridge
+set interfaces et-0/0/10 unit 600 vlan-id 600
+set interfaces et-0/0/11 flexible-vlan-tagging
+set interfaces et-0/0/11 encapsulation flexible-ethernet-services
+set interfaces et-0/0/11 unit 550 encapsulation vlan-ccc
+set interfaces et-0/0/11 unit 550 vlan-id 550
+set interfaces et-0/0/11 unit 550 family ccc
+set interfaces lo0 unit 0 family inet address 6.6.6.6/32
+set interfaces lo0 unit 0 family mpls
+set policy-options policy-statement RRC term 2 from protocol direct
+set policy-options policy-statement RRC term 2 from route-filter 6.6.6.6/32 exact
+set policy-options policy-statement RRC term 2 then accept
+set policy-options policy-statement RRC then reject
+set routing-instances ID550 instance-type evpn-vpws
+set routing-instances ID550 protocols evpn interface et-0/0/11.550 vpws-service-id local 500
+set routing-instances ID550 protocols evpn interface et-0/0/11.550 vpws-service-id remote 5000
+set routing-instances ID550 interface et-0/0/11.550
+set routing-instances ID550 route-distinguisher 6.6.6.6:550
+set routing-instances ID550 vrf-target target:500:550
+set routing-instances VPLS600 instance-type mac-vrf
+set routing-instances VPLS600 protocols evpn encapsulation mpls
+set routing-instances VPLS600 service-type vlan-based
+set routing-instances VPLS600 route-distinguisher 6.6.6.6:500
+set routing-instances VPLS600 vrf-target target:500:500
+set routing-instances VPLS600 vlans VLAN600 vlan-id 600
+set routing-instances VPLS600 vlans VLAN600 interface et-0/0/10.600
+set routing-options router-id 6.6.6.6
+set routing-options autonomous-system 500
+set protocols bgp group RRC type internal
+set protocols bgp group RRC local-address 6.6.6.6
+set protocols bgp group RRC hold-time 20
+set protocols bgp group RRC advertise-inactive
+set protocols bgp group RRC family inet unicast
+set protocols bgp group RRC family l2vpn signaling
+set protocols bgp group RRC family evpn signaling
+set protocols bgp group RRC export RRC
+set protocols bgp group RRC neighbor 8.8.8.8
+set protocols bgp advertise-inactive
+set protocols l2circuit neighbor 7.7.7.7 interface et-0/0/10.100 virtual-circuit-id 100
+set protocols l2circuit neighbor 7.7.7.7 interface et-0/0/10.100 description TUNEL_2
+set protocols l2circuit neighbor 7.7.7.7 interface et-0/0/10.100 encapsulation-type ethernet-vlan
+set protocols ldp interface et-0/0/0.0
+set protocols ldp interface lo0.0
+set protocols mpls no-cspf
+set protocols mpls label-switched-path PE1toPE3 to 8.8.8.8
+set protocols mpls interface et-0/0/0.0
+set protocols mpls interface lo0.0
+set protocols ospf area 0.0.0.0 interface et-0/0/0.0 interface-type p2p
+set protocols ospf area 0.0.0.0 interface lo0.0 passive
+set protocols rsvp interface et-0/0/0.0
+set protocols rsvp interface lo0.0
