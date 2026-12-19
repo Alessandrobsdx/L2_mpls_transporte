@@ -55,6 +55,9 @@ No PE (eVOS3), vamos checar as a conexão e verificar se o tunnel esta up.
 Por fim, testa ping da matriz para filial, e filial para matriz.
 
 
+Matriz.
+
+![alt text](https://github.com/Alessandrobsdx/L2_mpls_transporte/blob/main/matriz.png)
 
 
 
