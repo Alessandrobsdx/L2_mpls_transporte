@@ -23,3 +23,8 @@ A interface ethernet 0/0 esta em modo trunk, e autorizando alguns vlans como est
 ![alt text](https://github.com/Alessandrobsdx/L2_mpls_transporte/blob/main/trunk.png)
 
 
+Pelo lado da matriz no switch metro-03 se verificar as interfaces estarão com a mesma configuração.
+
+
+
+
