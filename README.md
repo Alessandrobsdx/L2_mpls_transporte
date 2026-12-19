@@ -44,3 +44,8 @@ Vamos verificar questão dos PES (eVOS2) e (eVOS3), configurações de vlans e l
 No PE (eVOS2), vamos checar as a conexão e verificar se o tunnel esta up.
 
 
+![alt text](https://github.com/Alessandrobsdx/L2_mpls_transporte/blob/main/evos2-tunnel.png)
+
+
+
+
