@@ -28,3 +28,9 @@ Pelo lado da matriz no switch metro-03 se verificar as interfaces estarão com a
 
 
 ![alt text](https://github.com/Alessandrobsdx/L2_mpls_transporte/blob/main/metro-03.png)
+
+
+Vamos verificar questão dos PES (eVOS2) e (eVOS3), configurações de vlans e l2circit.
+
+(eVOS2)
+
