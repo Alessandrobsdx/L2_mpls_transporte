@@ -34,4 +34,4 @@ Vamos verificar questão dos PES (eVOS2) e (eVOS3), configurações de vlans e l
 
 (eVOS2)
 
-![alt text](https://github.com/Alessandrobsdx/L2_mpls_transporte/blob/main/evosr2.png)
+![alt text](https://github.com/Alessandrobsdx/L2_mpls_transporte/blob/main/evos2.png)
