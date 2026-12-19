@@ -46,6 +46,10 @@ No PE (eVOS2), vamos checar as a conexão e verificar se o tunnel esta up.
 
 ![alt text](https://github.com/Alessandrobsdx/L2_mpls_transporte/blob/main/evos2-tunnel.png)
 
+No PE (eVOS3), vamos checar as a conexão e verificar se o tunnel esta up.
+
+
+![alt text](https://github.com/Alessandrobsdx/L2_mpls_transporte/blob/main/evos3-tunnel.png)
 
 
 
