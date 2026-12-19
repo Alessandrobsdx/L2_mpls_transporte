@@ -17,24 +17,45 @@ set interfaces ge-0/0/0 unit 0 family inet address 10.252.1.1/30
 set interfaces ge-0/0/0 unit 0 family mpls
 
 set interfaces ge-0/0/1 unit 0 family inet address 10.253.1.1/30
+
 set interfaces ge-0/0/1 unit 0 family mpls
+
 set interfaces ge-0/0/2 unit 0 family inet address 10.250.8.1/30
+
 set interfaces ge-0/0/2 unit 0 family mpls
+
 set interfaces lo0 unit 0 family inet address 1.1.1.1/32
+
 set interfaces lo0 unit 0 family mpls
+
 set routing-options router-id 1.1.1.1
+
 set protocols rsvp interface ge-0/0/2.0
+
 set protocols rsvp interface ge-0/0/1.0
+
 set protocols rsvp interface ge-0/0/0.0
+
 set protocols mpls interface ge-0/0/0.0
+
 set protocols mpls interface ge-0/0/1.0
+
 set protocols mpls interface ge-0/0/2.0
+
 set protocols mpls interface lo0.0
+
 set protocols ospf area 0.0.0.0 interface lo0.0 passive
+
 set protocols ospf area 0.0.0.0 interface ge-0/0/0.0 interface-type p2p
+
 set protocols ospf area 0.0.0.0 interface ge-0/0/1.0 interface-type p2p
+
 set protocols ospf area 0.0.0.0 interface ge-0/0/2.0 interface-type p2p
+
 set protocols ldp interface ge-0/0/0.0
+
 set protocols ldp interface ge-0/0/1.0
+
 set protocols ldp interface ge-0/0/2.0
+
 set protocols ldp interface lo0.0
