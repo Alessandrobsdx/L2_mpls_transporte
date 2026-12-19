@@ -1,6 +1,6 @@
 set version 14.1R1.10
 
-set system host-name vSRX-1;
+set system host-name vSRX-1
 
 set system root-authentication encrypted-password "$1$uIGxnJri$qc7BFAITug8tIF899hX6v0"
 
