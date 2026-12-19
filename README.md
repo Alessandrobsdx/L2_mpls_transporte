@@ -17,4 +17,8 @@ Pela imagem acima temos dois firewalls matriz do lado direito e filial do lado e
 ![alt text](https://github.com/Alessandrobsdx/L2_mpls_transporte/blob/main/vlan100.png)
 
 
+A interface ethernet 0/0 esta em modo trunk, e autorizando alguns vlans como esta na foto abaixo.
+
+
+
 
